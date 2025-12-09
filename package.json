@@ -54,11 +54,13 @@
     ],
     "overrides": {
       "@auth/core": "0.41.3",
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.8",
+      "postcss-selector-parser": "6.1.5"
     }
   },
   "overrides": {
     "@auth/core": "0.41.3",
-    "minimatch": "11.0.8"
+    "minimatch": "11.0.8",
+    "postcss-selector-parser": "6.1.5"
   }
 }
