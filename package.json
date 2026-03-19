@@ -22,8 +22,8 @@
     "clsx": "^2.1.1",
     "disable-devtool": "^0.3.8",
     "lucide-react": "^0.475.0",
-    "next": "15.5.29",
-    "next-auth": "5.0.0-beta.32",
+    "next": "15.1.6",
+    "next-auth": "5.0.0-beta.25",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.2",
@@ -43,7 +43,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.1.6",
-    "postcss": "^8",
+    "postcss": "^8.5.23",
     "prisma": "^6.3.1",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
@@ -54,15 +54,15 @@
     ],
     "overrides": {
       "@auth/core": "0.41.3",
-      "flatted": "3.4.2"
-    }
+      "flatted": "3.4.2",
+    "postcss": "^8.5.23"
+  }
   },
   "overrides": {
     "@auth/core": "0.41.3",
     "flatted": "3.4.2",
     "glob": "14.0.6",
     "js-cookie": "3.0.7",
-    "brace-expansion": "2.1.7",
-    "js-yaml": "4.3.2"
+    "postcss": "$postcss"
   }
 }
