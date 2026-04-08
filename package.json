@@ -51,6 +51,12 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "@prisma/client"
-    ]
+    ],
+    "overrides": {
+      "@auth/core": "0.41.3"
+    }
+  },
+  "overrides": {
+    "@auth/core": "0.41.3"
   }
 }
