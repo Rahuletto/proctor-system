@@ -7,6 +7,7 @@ settings:
 overrides:
   '@auth/core': 0.41.3
   postcss: 8.5.34
+  sharp: 0.35.6
   minimatch: 11.0.8
   '@humanfs/node': 0.16.8
   picomatch: 2.3.2
