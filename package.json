@@ -54,11 +54,12 @@
     ],
     "overrides": {
       "@auth/core": "0.41.3",
-      "glob": "14.0.6"
+      "flatted": "3.4.2"
     }
   },
   "overrides": {
     "@auth/core": "0.41.3",
+    "flatted": "3.4.2",
     "glob": "14.0.6"
   }
 }
