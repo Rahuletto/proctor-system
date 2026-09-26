@@ -54,11 +54,13 @@
     ],
     "overrides": {
       "@auth/core": "0.41.3",
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.8",
+      "picomatch": "2.3.2"
     }
   },
   "overrides": {
     "@auth/core": "0.41.3",
-    "minimatch": "11.0.8"
+    "minimatch": "11.0.8",
+    "picomatch": "2.3.2"
   }
 }
