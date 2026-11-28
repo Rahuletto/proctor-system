@@ -53,10 +53,12 @@
       "@prisma/client"
     ],
     "overrides": {
-      "@auth/core": "0.41.3"
+      "@auth/core": "0.41.3",
+      "js-cookie": "3.0.7"
     }
   },
   "overrides": {
-    "@auth/core": "0.41.3"
+    "@auth/core": "0.41.3",
+    "js-cookie": "3.0.7"
   }
 }
