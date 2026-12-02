@@ -20,6 +20,20 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Linting and formatting
+
+This project uses [oxlint](https://oxc.rs/docs/guide/usage/linter) and
+[oxfmt](https://oxc.rs/docs/guide/usage/formatter) (installed as dev dependencies):
+
+```bash
+npm run lint           # oxlint
+npm run lint:fix       # oxlint --fix
+npm run format         # oxfmt (write changes)
+npm run format:check   # oxfmt --check (no writes)
+```
+
+Configuration lives in `.oxlintrc.json` and `.oxfmtrc.json`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
